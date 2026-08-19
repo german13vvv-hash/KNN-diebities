@@ -1,1 +1,1 @@
-# KNN-diebities
+#KNN-diabetes-analyzer
